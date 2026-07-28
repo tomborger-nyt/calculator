@@ -15,3 +15,7 @@ npm-debug.log
 
 # dante
 dante-resources
+
+# playwright-cli writes page snapshots and screenshots here while
+# the live test drives the running application
+.playwright-cli
