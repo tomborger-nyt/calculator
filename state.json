@@ -1,19 +1,6 @@
 {
   "filelock": {
     "last_audit_at": null,
-    "locks": {
-      "src/component/Button.css": {
-        "reserved_at": "2026-07-27T19:29:35Z",
-        "task": "wg-1882"
-      },
-      "src/component/Button.js": {
-        "reserved_at": "2026-07-27T19:29:35Z",
-        "task": "wg-1882"
-      },
-      "src/component/Button.module.css": {
-        "reserved_at": "2026-07-27T19:29:35Z",
-        "task": "wg-1882"
-      }
-    }
+    "locks": {}
   }
 }
